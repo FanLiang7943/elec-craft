@@ -1,0 +1,34 @@
+[package]
+name = "ec-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.6.0"
+axum = { version = "0.8.9", features = ["ws"] }
+clap = "4.6.10"
+ec-command = { version = "0.1.0", path = "../../crates/ec-command" }
+ec-core = { version = "0.1.0", path = "../../crates/ec-core" }
+ec-i18n = { version = "0.1.0", path = "../../crates/ec-i18n" }
+ec-model = { version = "0.1.0", path = "../../crates/ec-model" }
+ec-protocol = { version = "0.1.0", path = "../../crates/ec-protocol" }
+ec-rules = { version = "0.1.0", path = "../../crates/ec-rules" }
+ec-store = { version = "0.1.0", path = "../../crates/ec-store" }
+ec-store-mysql = { version = "0.1.0", path = "../../crates/ec-store-mysql" }
+ec-store-sqlite = { version = "0.1.0", path = "../../crates/ec-store-sqlite" }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "net", "sync", "signal"] }
+tracing = "0.1.45"
+tracing-subscriber = "0.3.24"
+uuid = { version = "1.29.3", features = ["v4"] }
+
+[dev-dependencies]
+ec-client = { path = "../../crates/ec-client" }
+ec-command = { path = "../../crates/ec-command" }
+tempfile = "3.27.0"

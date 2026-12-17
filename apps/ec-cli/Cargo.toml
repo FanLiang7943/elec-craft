@@ -1,0 +1,28 @@
+[package]
+name = "ec-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["string"] }
+ec-command = { version = "0.1.0", path = "../../crates/ec-command" }
+ec-core = { version = "0.1.0", path = "../../crates/ec-core" }
+ec-i18n = { version = "0.1.0", path = "../../crates/ec-i18n" }
+ec-io-visio = { version = "0.1.0", path = "../../crates/ec-io-visio" }
+ec-model = { version = "0.1.0", path = "../../crates/ec-model" }
+ec-report = { version = "0.1.0", path = "../../crates/ec-report" }
+ec-rules = { version = "0.1.0", path = "../../crates/ec-rules" }
+ec-schematic = { version = "0.1.0", path = "../../crates/ec-schematic" }
+ec-store = { version = "0.1.0", path = "../../crates/ec-store" }
+ec-store-mysql = { version = "0.1.0", path = "../../crates/ec-store-mysql" }
+ec-store-sqlite = { version = "0.1.0", path = "../../crates/ec-store-sqlite" }
+ec-symbol = { version = "0.1.0", path = "../../crates/ec-symbol" }
+
+[dev-dependencies]
+tempfile = "3.27.0"

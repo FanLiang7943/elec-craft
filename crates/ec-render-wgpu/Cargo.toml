@@ -1,0 +1,18 @@
+[package]
+name = "ec-render-wgpu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ec-render = { version = "0.1.0", path = "../ec-render" }
+pollster = "1.0.3"
+wgpu = "30.0.2"
+
+[dev-dependencies]
+ec-render-cpu = { path = "../ec-render-cpu" }
+ec-symbol = { path = "../ec-symbol" }

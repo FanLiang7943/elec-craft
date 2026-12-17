@@ -1,0 +1,32 @@
+[package]
+name = "ec-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ec-client = { version = "0.1.0", path = "../../crates/ec-client" }
+ec-command = { version = "0.1.0", path = "../../crates/ec-command" }
+ec-core = { version = "0.1.0", path = "../../crates/ec-core" }
+ec-i18n = { version = "0.1.0", path = "../../crates/ec-i18n" }
+ec-io-visio = { version = "0.1.0", path = "../../crates/ec-io-visio" }
+ec-model = { version = "0.1.0", path = "../../crates/ec-model" }
+ec-protocol = { version = "0.1.0", path = "../../crates/ec-protocol" }
+ec-render = { version = "0.1.0", path = "../../crates/ec-render" }
+ec-render-cpu = { version = "0.1.0", path = "../../crates/ec-render-cpu" }
+ec-render-wgpu = { version = "0.1.0", path = "../../crates/ec-render-wgpu" }
+ec-report = { version = "0.1.0", path = "../../crates/ec-report" }
+ec-rules = { version = "0.1.0", path = "../../crates/ec-rules" }
+ec-schematic = { version = "0.1.0", path = "../../crates/ec-schematic" }
+ec-store = { version = "0.1.0", path = "../../crates/ec-store" }
+ec-store-mysql = { version = "0.1.0", path = "../../crates/ec-store-mysql" }
+ec-store-sqlite = { version = "0.1.0", path = "../../crates/ec-store-sqlite" }
+ec-symbol = { version = "0.1.0", path = "../../crates/ec-symbol" }
+ec-worksheet = { version = "0.1.0", path = "../../crates/ec-worksheet" }
+eframe = { version = "0.38.0", default-features = false, features = ["default_fonts", "wgpu", "wayland", "x11", "accesskit"] }
+egui_dock = "0.23.0"
+egui_extras = "0.38.0"

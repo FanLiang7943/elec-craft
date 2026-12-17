@@ -1,0 +1,22 @@
+[package]
+name = "ec-io-visio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ec-core = { version = "0.1.0", path = "../ec-core" }
+ec-i18n = { version = "0.1.0", path = "../ec-i18n" }
+ec-model = { version = "0.1.0", path = "../ec-model" }
+ec-rules = { version = "0.1.0", path = "../ec-rules" }
+ec-schematic = { version = "0.1.0", path = "../ec-schematic" }
+ec-symbol = { version = "0.1.0", path = "../ec-symbol" }
+thiserror = "2.0.21"
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+ec-command = { path = "../ec-command" }

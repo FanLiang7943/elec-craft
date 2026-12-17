@@ -1,0 +1,9 @@
+=A1+L1-X1
+External target,External core,Terminal,Bridge,Internal core,Internal target,Potential
+=A1+L2-M1:U,=A1-W1:1,1,,,=A1+L1-K1:2,#2
+=A1+L2-M1:V,=A1-W1:2,2,,,=A1+L1-K1:4,#3
+=A1+L2-M1:W,=A1-W1:3,3,,,=A1+L1-K1:6,#4
+=A1+L2-S1:13,=A1-W2:1,5,1,,=A1+L1-F1:2,+24V
+=A1+L2-S1:14,=A1-W2:2,6,,,=A1+L1-K1:A1,#1
+=A1+L2-S2:13,=A1-W2:3,7,1,,,+24V
+=A1+L2-M1:PE,=A1-W1:PE,PE,,,,#6

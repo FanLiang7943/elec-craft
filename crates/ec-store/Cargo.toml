@@ -1,0 +1,16 @@
+[package]
+name = "ec-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ec-command = { version = "0.1.0", path = "../ec-command" }
+ec-core = { version = "0.1.0", path = "../ec-core" }
+ec-model = { version = "0.1.0", path = "../ec-model" }
+ec-symbol = { version = "0.1.0", path = "../ec-symbol" }
+thiserror = "2.0.21"
