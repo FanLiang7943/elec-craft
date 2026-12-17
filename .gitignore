@@ -6,5 +6,3 @@ mysql-test.url
 /PLAN.md
 /docs/
 /.idea/
-crates/ec-store-mysql/migrations/0001_init.sql
-crates/ec-store-sqlite/migrations/0001_init.sql
